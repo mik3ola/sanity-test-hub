@@ -1,5 +1,5 @@
 // Configuration for the Sanity Test Reports Hub
-// Automatically updated by GitHub Actions on 2026-12-06 06:25:01
+// Automatically updated by GitHub Actions on 2026-12-07 06:53:57
 
 const REPOSITORIES = [
     {
